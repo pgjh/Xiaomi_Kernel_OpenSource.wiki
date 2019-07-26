@@ -1,6 +1,4 @@
 How to compile kernel standalone
-Jump to bottom
-Isaac Chen edited this page on 14 Jun · 26 revisions
 Host: ubuntu 18.04
 
 Phone: Xiaomi Max 3
